@@ -19,6 +19,10 @@ VS Code 계열 에디터의 창 색을 바꾸는 작은 설정 모음입니다. 
 
 Antigravity IDE, VS Code, VS Code Insiders, Cursor, Windsurf, VSCodium
 
+색을 칠하는 설정(`workbench.colorCustomizations`)은 VS Code 계열이 모두 쓰는 표준 기능이라, 폴더에 설치하는 방식은 에디터 종류와 상관없이 같습니다.
+다만 이 꾸러미는 Antigravity IDE 를 기준으로 만들었고, 다른 에디터는 실제 앱을 띄워서 색이 칠해지는 것까지는 확인하지 못했습니다.
+다른 에디터에 대해서는 설정 파일을 쓰는 위치를 찾고 되돌리는 동작만 임시 폴더로 시험했습니다. 안 되는 게 있으면 알려 주세요.
+
 ## 쓰는 법 (3가지, 편한 것으로)
 
 ### 1. 직접 붙여 넣기 (도구 없음)
