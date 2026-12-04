@@ -20,7 +20,7 @@ VS Code 계열 에디터의 창 색을 바꾸는 작은 설정 모음입니다. 
 Antigravity IDE, VS Code, VS Code Insiders, Cursor, Windsurf, VSCodium
 
 색을 칠하는 설정(`workbench.colorCustomizations`)은 VS Code 계열이 모두 쓰는 표준 기능이라, 폴더에 설치하는 방식은 에디터 종류와 상관없이 같습니다.
-다만 이 꾸러미는 Antigravity IDE 를 기준으로 만들었고, 다른 에디터는 실제 앱을 띄워서 색이 칠해지는 것까지는 확인하지 못했습니다.
+다만 이 꾸러미는 Antigravity IDE 를 기준으로 만들었고, 다른 에디터는 실제 앱을 띄워서 색이 칠해지는 것까지는 확인하지 못했으니, 거기서는 안 될 수도 있습니다.
 다른 에디터에 대해서는 설정 파일을 쓰는 위치를 찾고 되돌리는 동작만 임시 폴더로 시험했습니다. 안 되는 게 있으면 알려 주세요.
 
 ## 쓰는 법 (3가지, 편한 것으로)
@@ -129,6 +129,8 @@ Two small color palettes (`lime-white`, `orange-white`) for VS Code family edito
 Give each project folder its own accent color so you can tell windows apart at a glance.
 
 - Supported: Antigravity IDE, VS Code, VS Code Insiders, Cursor, Windsurf, VSCodium.
+  Built against Antigravity IDE. The other editors were not run as real apps (only settings-path detection and revert were
+  tested in temporary folders), so it may not work there.
 - `python install.py --palette lime-white` writes `.vscode/settings.json` in the current folder.
   `--user` targets user settings, `--fonts` adds font settings, `--dry` previews, `--revert` restores the backup.
 - It only overwrites the palette's keys, replaces only the `[Default Light Modern]` block, backs up to
