@@ -197,8 +197,11 @@ def build_tail(d: dict):
         return out, 0, []
     blocks, missing, lines = 0, [], []
     lines.append("body[data-look=new],body[data-look=new].vscode-light{--app-brand-edge:%s;--app-brand-text:%s;"
-                 "--app-brand-fill-strong:%s;--app-brand-tint:%s;--app-main-button-text:%s;--app-spinner-foreground:%s}"
-                 % (EDGE, EDGE, FILL_HOVER, TINT, ON_FILL, EDGE))
+                 "--app-brand-fill-strong:%s;--app-brand-tint:%s;--app-main-button-text:%s;--app-spinner-foreground:%s;"
+                 # 권한 묻기 「Yes」 같은 주 버튼: 확장 기본은 면=검정·글자=흰색이다.
+                 # 글자만 button.foreground 로 바꾸면 어두운 글자색일 때 검정 위 검정이 되니 면·테두리·hover 도 같이 바꾼다.
+                 "--app-main-button-fill:%s;--app-main-button-border:%s;--app-main-button-hover:%s}"
+                 % (EDGE, EDGE, FILL_HOVER, TINT, ON_FILL, EDGE, FILL, FILL, FILL_HOVER))
     lines.append("body[data-look=new]{--app-claude-orange:%s;--app-claude-clay-button-orange:%s}" % (EDGE, FILL))
     blocks += 1
 
